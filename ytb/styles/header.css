@@ -61,7 +61,6 @@
 .upload-icon-container .tooltip,
 .notifications-icon-container .tooltip,
 .search-button .tooltip{
-  font-family: roboto, Arial;
   position: absolute;
   background-color: gray;
   color: white;
@@ -110,7 +109,6 @@
   
 }
 .search-bar::placeholder{
-  font-family: Roboto, Arial;
   font-size: 14px;
 }
 
@@ -141,7 +139,6 @@
   right: -3px;
   background-color: rgb(181, 3, 3);
   color: white;
-  font-family: roboto, Arial;
   font-size: 10px;
   padding-left: 4px;
   padding-right: 4px;
